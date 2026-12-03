@@ -13,6 +13,7 @@ The pages in this section provide information on:
 
 - [Panning and zooming the map](./adjusting_view.html)
 - [Using the View Panel](./view_panel.html)
+- [Collapsing and expanding branches](./collapse-branches.html)
 
 To move the selection from one box to another with a keyboard, see [Select Boxes and Navigate a Map](./selecting_boxes_and_navigating.html).
 
