@@ -38,3 +38,30 @@ Select the published assignment in the **Assignments** window, then select **Cop
 ## Unpublish an assignment
 
 Select the assignment and select **Unpublish**. Students can no longer begin the unpublished assignment.
+
+## Duplicate an assignment
+
+Duplicating an assignment creates a new, unpublished assignment with the same settings as the original, including its quiz, dates, number of attempts, scoring method, and solution settings.
+
+1. Select the assignment in the **Assignments** window.
+2. Select **Duplicate**.
+3. Review or change the suggested name. The suggested name is the original assignment’s name followed by “copy.”
+4. Select **OK**.
+5. Review the duplicate’s settings before publishing it.
+
+![The dialog for naming a duplicated assignment, with a suggested name ending in copy.](./images/assignment-duplicate.png)
+
+## Archive or restore an assignment
+
+Archiving removes an assignment from the normal list without permanently deleting it.
+
+1. Select the assignment in the **Assignments** window.
+2. Select **Archive**.
+
+To view or restore archived assignments:
+
+1. Select **Show Archived**.
+2. Select the archived assignment.
+3. Select **Unarchive**.
+
+![The Assignments window showing the Duplicate, Archive, and Show Archived controls.](./images/assignments-manage.png)
