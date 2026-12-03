@@ -16,6 +16,10 @@ nav_order: 2
 
 The class appears in the list on the left side of the **Classes** window. Select a class in that list to view its students, TAs, and assignments.
 
+## Find a class
+
+Enter all or part of a class’s name in the search box. You can also use the **Sort** menu to change the order in which classes appear.
+
 ## Invite students
 
 1. Select the class in the **Classes** window.
@@ -29,7 +33,19 @@ Students enroll themselves by opening the link. See [Join a Class](./join-class.
 
 ## Manage enrolled students
 
-The **Students** tab displays each student's chosen name, account email, and status. Select **Set Removed** to remove a student's access to the class. A removed student can be made active again from the same list.
+The **Students** tab displays each student’s class display name, account email, and status. Select **Remove** to remove a student’s access to the class. A removed student can be made active again from the same list.
+
+## View a student’s grades
+
+1. Select the class in the **Classes** window.
+2. Select the **Students** tab.
+3. Select **Grades** beside the student.
+
+![The Classes window with the Grades button beside an enrolled student identified by an arrow.](./images/classes-student-grades.png)
+
+The student grade overview lists the student’s assignments. For each finalized assignment, it shows the grade, percentage, number of attempts, and finalization date.
+
+![A student grade overview showing assignments, grades, percentages, attempts, and finalization dates.](./images/student-grade-overview.png)
 
 ## Rename or delete a class
 

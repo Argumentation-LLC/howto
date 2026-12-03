@@ -35,4 +35,24 @@ Set the **Score** value beside each question or bank item to specify its contrib
 - Select the export command beside a quiz to download it as a JSON file.
 - Select **Import** at the top of the window and choose an exported quiz file to add it to your quizzes.
 
+## Manage quizzes
+
+### Duplicate a quiz
+
+1. Select the **Duplicate** icon beside the quiz.
+2. Enter a name for the duplicate. The suggested name is the original quiz’s name followed by “copy.”
+3. Confirm the new name.
+
+### Archive or restore a quiz
+
+Select the **Archive** icon beside a quiz to remove it from the normal list without permanently deleting it.
+
+![The Quizzes window with the Duplicate, Archive, and Show Archived controls identified.](./images/quizzes-manage.png)
+
+To view or restore archived quizzes:
+
+1. Select **Show Archived**.
+2. Find the archived quiz.
+3. Select its unarchive control.
+
 A quiz is not available to students until you use it in a published assignment.

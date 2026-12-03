@@ -9,6 +9,17 @@ nav_order: 9
 
 You can open an available assignment from the link supplied by your instructor or from **My Assignments** in **Main Menu**.
 
+## Change the name shown in a class
+
+You can use a different display name in each class. Changing this name does not change the names shown in your other classes.
+
+1. Open **Main Menu** and select **My Assignments**.
+2. Find the class whose display name you want to change.
+3. Select the pencil icon beside your current name.
+4. Enter the name you want to use in that class and confirm the change.
+
+![The My Assignments window with arrows identifying the pencil icon beside the student's display name in each class.](./images/class-display-name.png)
+
 ## Answer questions
 
 The question prompt appears in the Scratchpad. Your answer may consist of work on the canvas, text in the Scratchpad, or both. For example, a question may ask you to construct or complete an argument map on the canvas and use the Scratchpad for accompanying notes.
