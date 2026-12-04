@@ -32,6 +32,7 @@ The keyboard commands below work while you are using the map workspace. You can 
 | Cycle among reason, objection, and other | `Shift+Alt+G` | `Shift+Option+G` |
 | Open the Tag menu | `Shift+Alt+T` | `Shift+Option+T` |
 | Mark or unmark an unstated premise | `Shift+Alt+U` | `Shift+Option+U` |
+| Collapse or expand the selected inference box | `Shift+Alt+L` | `Shift+Option+L` |
 
 ## Move boxes
 
